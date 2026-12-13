@@ -1,0 +1,92 @@
+<svg id="preview" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 816 528" role="img" aria-labelledby="title description" font-family="Arial, sans-serif">
+  <title id="title">Проезд к офису «Континент Авиа» с двух сторон Ореховской улицы</title>
+  <desc id="description">Со стороны Рельсовой поверните налево, со стороны улицы Патриотов направо. У улицы Блюхера пересеките трамвайные пути, сразу поверните налево, затем направо к дому 80, корпусу 2. Схема без масштаба. Данные © OpenStreetMap contributors, https://www.openstreetmap.org/copyright</desc>
+  <style>
+    #preview:target #credit { display: none; }
+  </style>
+  <defs>
+    <path id="houses" d="M0 0h15v14H0zM2 23h18v13H2zM0 45h11v18H0zM1 73h19v12H1zM4 93h10v13H4z"/>
+    <path id="rail" d="M-20 369Q80 392 157 392H502Q539 392 580 384L836 341"/>
+    <path id="street" d="M-20 400Q72 422 150 422H512Q536 422 575 414L836 370"/>
+    <path id="drive" d="M518 422V380Q518 359 498 359H434Q420 359 420 345V239Q420 214 430 192L469 96Q473 86 462 82L454 79"/>
+    <path id="arrow" d="M-6-5L2 0L-6 5" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+
+  <svg width="816" height="528" overflow="hidden">
+    <rect width="816" height="528" fill="#edf1f4"/>
+    <path fill="#d2e7d8" d="M0 0H212L130 182L85 201L0 375ZM480 0H815V66L723 92L681 64L533 74L474 150H455ZM465 137L495 142L500 235H449L436 211ZM0 383L112 402H527L836 353V332L529 380H125L0 357Z"/>
+    <path fill="none" stroke="white" stroke-width="10" stroke-linejoin="round" d="M519-10L456 142M483 63L670 54L686 274L808 273M499 64L506 210L515 266L508 312L518 380M540 60L556 286M585 55L600 279M630 55L644 277M678 60L714 93L755 194L777 216L824 225M499 153L685 142M515 286L738 267L818 276M511 358L817 311M617 400L631 496M701 394L713 465M99 488L579 498L835 461M320 217H420M309 52L309 323H201M213 158L209 324M180-10Q207 42 100 243L15 420"/>
+    <path d="M214-10L147 148L27 420" stroke="#c1cccf" stroke-width="7" fill="none"/>
+    <path d="M214-10L147 148L27 420" stroke="white" stroke-width="4" stroke-dasharray="11 6" fill="none"/>
+
+    <g fill="#d6dfe6" stroke="#cad6de" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M222 95H296V192H238V118H222ZM183 246H288V299H178ZM239 338H323V367H239ZM323 102H360V161H323ZM326 229H389V257H326ZM324 271H352V314H324ZM364 267H397V338H340V321H364ZM437 248H483V274H437ZM438 290H467V326H438Z"/>
+      <path d="M147 318H186V358H147ZM123 365H163V375H123ZM354 126H389V157H354ZM363 169H393V197H363Z"/>
+      <g transform="rotate(-4 620 120)">
+        <use href="#houses" x="516" y="58"/><use href="#houses" x="561" y="49"/>
+        <use href="#houses" x="604" y="61"/><use href="#houses" x="650" y="69"/>
+        <use href="#houses" x="563" y="167"/><use href="#houses" x="606" y="176"/>
+        <use href="#houses" x="650" y="162"/><use href="#houses" x="700" y="148"/>
+      </g>
+      <g transform="rotate(-8 684 314)">
+        <use href="#houses" transform="translate(568 310) rotate(-90)"/>
+        <use href="#houses" transform="translate(688 308) rotate(-90)"/>
+        <use href="#houses" transform="translate(689 334) rotate(-90)"/>
+      </g>
+      <path d="M95 446H123V459H95ZM144 449H183V470H144ZM207 446H241V460H207ZM560 444H594V458H560ZM659 437L682 433L685 450L662 454ZM731 424L772 417L776 441L736 448Z"/>
+    </g>
+
+    <g fill="none">
+      <use href="#street" stroke="#ccd7df" stroke-width="40"/>
+      <use href="#street" stroke="white" stroke-width="36"/>
+      <use href="#rail" stroke="#91a2ae" stroke-width="6"/>
+      <use href="#rail" stroke="#f6f7f9" stroke-width="3" stroke-dasharray="9 3"/>
+      <use href="#drive" stroke="white" stroke-width="29"/>
+      <path d="M39 412Q92 422 150 422H518" stroke="#1b5bca" stroke-width="18"/>
+      <path d="M772 381L575 414Q536 422 518 422" stroke="#01776f" stroke-width="18"/>
+      <use href="#drive" stroke-linecap="round" stroke="#162e52" stroke-width="18"/>
+    </g>
+    <g>
+      <use href="#arrow" transform="translate(166 422)"/><use href="#arrow" transform="translate(348 422)"/>
+      <use href="#arrow" transform="translate(670 398) rotate(170)"/>
+      <use href="#arrow" transform="translate(519 393) rotate(-90)"/>
+      <use href="#arrow" transform="translate(465 359) rotate(180)"/>
+      <use href="#arrow" transform="translate(420 285) rotate(-90)"/>
+      <use href="#arrow" transform="translate(444 157) rotate(-67)"/>
+    </g>
+
+    <g fill="#40566c" font-weight="bold" font-size="25" text-anchor="middle" paint-order="stroke" stroke="#f4f7f9" stroke-width="7" stroke-linejoin="round">
+      <text x="400" y="464" font-size="27">Ореховская ул.</text>
+      <text transform="translate(537 191) rotate(-94)">ул. Блюхера</text>
+      <text transform="translate(74 220) rotate(-66)" font-size="21">Безводная ул.</text>
+      <text transform="translate(667 276) rotate(-5)" font-size="21">ул. Матюшенко</text>
+      <text x="258" y="159" font-size="20">80 к3</text>
+      <text x="378" y="308" font-size="21">80</text>
+      <text x="273" y="375" font-size="21">Трамвайные пути</text>
+    </g>
+
+    <g font-size="26" font-weight="bold">
+      <circle cx="40" cy="412" r="22" fill="#1b5bca" stroke="white" stroke-width="4"/>
+      <circle cx="772" cy="381" r="22" fill="#01776f" stroke="white" stroke-width="4"/>
+      <g fill="white" text-anchor="middle">
+        <text x="40" y="421">1</text>
+        <text x="772" y="390">2</text>
+      </g>
+      <rect x="17" y="452" width="211" height="51" rx="12" fill="#1b5bca"/>
+      <text x="122" y="487" text-anchor="middle" fill="white">С Рельсовой</text>
+      <rect x="538" y="452" width="261" height="51" rx="12" fill="#01776f"/>
+      <text x="669" y="487" text-anchor="middle" fill="white">От ул. Патриотов</text>
+    </g>
+
+    <path d="M445 68L467 77L454 107L432 98Z" stroke="#162e52" fill="#d9f250" stroke-width="3"/>
+    <rect x="62" y="23" width="341" height="91" rx="16" fill="#101f35"/>
+    <path d="M401 59L414 71L401 82Z" fill="#101f35"/>
+    <text x="84" y="61" fill="white" font-size="32" font-weight="bold">Континент Авиа</text>
+    <text x="84" y="94" fill="#d9f250" font-size="24" font-weight="bold">Ореховская, 80 к2</text>
+    <path d="M453 86C442 72 424 55 424 40A29 29 0 0 1 482 40C482 55 464 72 453 86Z" fill="#d9f250" stroke="#101f35" stroke-width="5"/>
+    <circle cx="453" cy="40" r="11" fill="#101f35"/>
+  </svg>
+  <a id="credit" href="https://www.openstreetmap.org/copyright">
+    <text x="800" y="521" fill="#435675" font-size="15" text-anchor="end">© OpenStreetMap contributors</text>
+  </a>
+</svg>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nikolyshin.github.io/continentavia-pages/sitemap.xml
